@@ -269,13 +269,13 @@
 #entry[PI, Ken Kennedy Institute at Rice University. #emph[Advancing AI for Climate Risk and Urban Resilience] with Sylvia Dee, Avantika Gori, Arlei Lopes da Silva, Jamie Padgett, and Noemi Vergopolan. (\$80,000)][2024--2025]
 
 
-#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Yi-Chen Yang. No.~2413382. (\$20,000)][2024--2025]
+#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Ethan Yang. No.~2413382. (\$20,000)][2024--2025]
 
 
 #entry[Co-PI, Rice University Sustainability Institute. #emph[Workshop on Nature-Based Solutions for Resilient Coastal Cities] PI: Philip Bedient, with Avantika Gori. (\$7,500)][2024--2025]
 
 
-#entry[PI, Texas Water Development Board. #emph[Developing Future Rainfall Frequency Grids for the State of Texas] with John Nielsen-Gammon. (Full grant \$192,828. Subaward \$77,750)][2022--2026]
+#entry[PI, Texas Water Development Board. #emph[Developing Future Rainfall Frequency Grids for the State of Texas] with John Nielsen-Gammon. (Full grant \$192,828. Subaward \$77,750)][2022--2027]
 
 
 #entry[Co-PI, National Science Foundation -- Climate and Large-Scale Dynamics (CLD). #emph[Collaborative Research: Evaluating the Past and Future of Mississippi River Hydroclimatology to Constrain Risk via Integrated Climate Modeling, Observations, and Reconstructions] PI: Sylvia Dee, with Samuel Muñoz. No.~2147781. (\$472,024)][2022--2025]
@@ -308,7 +308,7 @@
 
 #entry["Revisiting Our Design Criteria: What Hazards Should We Design for in a Changing Climate?". Hydrologic Sciences and Water Resources Engineering Seminar, #strong[University of Colorado Boulder], Remote Presentation.][2022]
 
-#entry["Adapting Engineering Design Criteria to a Changing Climate: Insights from House Elevation ". Technical Webinar, #strong[ASCE Central New Jersey Branch], Remote Presentation.][2022]
+#entry["Adapting Engineering Design Criteria to a Changing Climate: Insights from House Elevation". Technical Webinar, #strong[ASCE Central New Jersey Branch], Remote Presentation.][2022]
 
 #entry[Panelist. Extreme Weather: How To Report on a World That's Warmer, Colder, Wetter, Drier and Weirder, #strong[31st Annual Conference of the Society of Environmental Journalists], Houston, TX.][2022]
 
@@ -334,6 +334,8 @@
 
 
 == First-Author Conference and Workshop Presentations
+
+
 
 
 
@@ -465,6 +467,10 @@
 
 
 
+#entry[#advisee[Dongwook Kim]: "Comparing the Fidelity of Optimal Storm Sampling Approaches for Flood Hazard Assessment". #strong[American Geophysical Union Fall Meeting 2026], San Francisco, CA \[#emph[Poster]\].][2026]
+
+
+
 
 
 #entry[#advisee[Dongwook Kim]: "Evaluating the Generalization of Sentinel-1 Flood Mapping across Diverse Environments". #strong[Fall Meeting], #emph[Consortium for Enhancing Resilience and Catastrophe Modeling (CERCat)], Bethlehem, PA \[#emph[Poster]\].][2026]
@@ -581,17 +587,13 @@
 == Current Graduate Students
 
 
-#entry[Erika Adjei: #strong[M.S.] in Earth, Environmental, and Planetary Sciences, Rice University. #strong[Committee Member].][]
-
 #entry[Andres Calvo: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Committee Member].][2024---]
 
 #entry[Jingyi Chen: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Primary Advisor].][2026---]
 
-#entry[True Furrh: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Committee Member].][2021---]
+#entry[Fuad Hasan: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Committee Member].][2025---]
 
 #entry[Dongwook Kim: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Primary Advisor].][2024---]
-
-#entry[Sidhika Tripathee: #strong[M.S.] in Earth, Environmental, and Planetary Sciences, Rice University. #strong[Committee Member].][]
 
 #entry[Jiayue Yin: #strong[Ph.D.] in Earth, Environmental, and Planetary Sciences, Rice University. #strong[Committee Member].][2023---]
 
@@ -609,9 +611,11 @@
 #group-label[Committee Member]
 
 
+#entry[True Furrh: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. Thesis: #emph[As Above, So Below: Infiltration, Subsurface Storage, and Flooding in the Texas Coastal Prairie].][2026]
+
 #entry[Kelsey Murphy: #strong[Ph.D.] in Earth, Environmental, and Planetary Sciences, Rice University. Thesis: #emph[Past, Present, and Future Changes in Mississippi River Basin Hydroclimate].][2026]
 
-#entry[Valeriia Sobolevskaia: #strong[Ph.D.] in Earth, Environmental, and Planetary Sciences, Rice University. Thesis: #emph[The seismic signatures of the hydrological cycle as observed by distributed acoustic sensing].][2026]
+#entry[Valeriia Sobolevskaia: #strong[Ph.D.] in Earth, Environmental, and Planetary Sciences, Rice University. Thesis: #emph[The Seismic Signatures of the Hydrological Cycle as Observed by Distributed Acoustic Sensing].][2026]
 
 #entry[Karan Jakhar: #strong[Ph.D.] in Mechanical Engineering, Rice University. Thesis: #emph[Equation Discovery and Deep Learning for Geophysical Turbulence].][2025]
 
@@ -647,6 +651,8 @@
 #block(below: 1em, emph[Year indicates graduation year.])
 
 
+#entry[Dafa Briliant Herdiansyah: #emph[B.S. in Civil and Environmental Engineering], Nanyang Technological University.][2027]
+
 #entry[Zain Rahman: #emph[B.S. in Computer Science], Rice University.][2027]
 
 #entry[Kyle Olcott: #emph[B.S. in Civil and Environmental Engineering], Rice University.][2025]
@@ -658,6 +664,8 @@
 
 == Teams Advised
 
+
+#entry[#strong[Streamflow Forecasting over the US]: Rice Data to Knowledge (D2K) Lab.][Spring 2026]
 
 #entry[#strong[Optimal Policy for Decentralized Wastewater Systems (DWS) while Relaxing Certainty]: Rice Computational Mathematics and Operations Research (CMOR) Senior Project.][2024-2025]
 
@@ -718,6 +726,8 @@
 
 #entry[#strong[Co-Convener]. #emph[NH33A - Advances in Urban Flood Risk Assessment and Adaptation III Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
+#entry[#strong[Organizing Committee Member]. #emph[2025 Texas Climate Conference]. #strong[Rice University], Houston, TX.][2025]
+
 #entry[#strong[Co-Organizer]. #emph[Nature-Based Solutions for a Resilient Gulf Coast]. #strong[Rice University], Houston, TX.][2025]
 
 #entry[#strong[Primary Convener]. #emph[H31G - Integrating Social, Scientific, and Engineering Approaches to Identify and Address Gaps in Water Infrastructure and Household Water Security I Oral]. #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2023]
@@ -742,6 +752,8 @@
 == Media Highlights
 
 
+#entry["Inteligencia artificial y el pronóstico del tiempo". #strong[Telemundo Houston] \[#emph[podcast]\].][2026]
+
 #entry["Houston después de Harvey: ¿Estamos preparados para otro huracán? | Bajo la Amenaza del Golfo \#1". #strong[Telemundo Houston] \[#emph[recorded video interview]\].][2026]
 
 #entry["Nine years after Harvey: Is Houston safer from flooding?". #strong[KPRC 2 Houston] --- Taylor Bruck \[#emph[recorded video interview]\].][2026]
@@ -760,7 +772,7 @@
 
 #entry["Here are some things you can do to be better prepared for major flooding". #strong[Associated Press] --- Caleigh Wells \[#emph[print]\].][2025]
 
-#entry["ABC13-Luke Jones speaks with James Doss-Gollin, an assistant professor of Civil and Environmental Engineering at Rice University, about the key differences between flooding in Houston and central Texas.". #strong[ABC13] --- Luke Jones \[#emph[recorded video interview]\].][2025]
+#entry["Luke Jones speaks with James Doss-Gollin about the differences between flooding in Houston and Central Texas". #strong[ABC13] --- Luke Jones \[#emph[recorded video interview]\].][2025]
 
 #entry["After deadly flooding in Central Texas, state lawmakers look to prevent similar tragedies". #strong[KVUE] --- Daniel Perreault \[#emph[recorded video interview]\].][2025]
 
