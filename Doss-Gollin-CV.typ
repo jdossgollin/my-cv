@@ -159,12 +159,12 @@
 = Publications
 
 #text(fill: rice-blue, weight: "bold")[#super(typographic: false)[†] denotes Rice advisee publication].
-#link("https://scholar.google.com/citations?user=6ifLBBsAAAAJ")[Google Scholar #icon-scholar] #emph[citations]: 862, #emph[h-index]: 14, #emph[i10-index]: 17.
+#link("https://scholar.google.com/citations?user=6ifLBBsAAAAJ")[Google Scholar #icon-scholar] #emph[citations]: 942, #emph[h-index]: 14, #emph[i10-index]: 20.
 
 
 
 
-== In Prep. / Under Review
+== Preprints
 
 
 #entry[\[1\] Pollack, A., Benedict, J., Deb, M., #strong[Doss-Gollin, J.], Judi, D., Lehman, W., Lutz, N., Reesman, C., Sarazen, E., Son, Y., Srikrishnan, V., Sun, N., and Keller, K.: #emph[Unrefined National Building Inventories Can Mislead Risk Assessments and Decisions]. DOI: #mono(link("https://doi.org/10.2139/ssrn.5575271")[10.2139\/ssrn.5575271])][---]
@@ -244,53 +244,99 @@
 // Grants and Contracts
 = Sponsored Research
 
-#block(below: 1em, emph[Amounts reflect Rice portion for collaborative grants and subawards; total amount for direct awards.])
+#block(below: 1em, sticky: true, emph[Amounts reflect Rice portion for collaborative grants and subawards; total amount for direct awards.])
+
+
+
+
+
+== Active
+
+#block(below: 0.8em, sticky: true, emph[Total of amounts listed: \$1,887,317.])
+
 
 
 
 #entry[PI, National Science Foundation -- Infrastructure Systems and People. #emph[CAREER: Drain or Retain? Strategic Assessment of Integrated Flood Infrastructure Portfolios with Physics-Informed ML]. No.~2543303. (\$599,581)][2026--2031]
 
 
+
+
 #entry[PI, Ken Kennedy Institute at Rice University. #emph[AI for Catastrophe Modeling and Resilience] with Avantika Gori, Katherine Ensor, Jamie Padgett, Xinwu Qian, Arlei Lopes da Silva, and Noemi Vergopolan. (\$55,000)][2026--2027]
+
+
 
 
 #entry[Co-PI, National Science Foundation -- Confronting Hazards, Impacts and Risks for a Resilient Planet (CHIRRP). #emph[RAISE: Flood Resilience in Rural Texas Communities] PI: Avantika Gori, with Andrew Juan and Keri Stephens. No.~2440167. (\$999,986)][2025--2028]
 
 
+
+
 #entry[PI, Consortium for Enhancing Resilience and Catastrophe Modeling (CERCAT). #emph[A Nonstationary Joint Probability Method for Tropical Cyclone Hazard Assessment] with Avantika Gori. No.~P12. (\$75,000)][2025--2026]
+
+
 
 
 #entry[PI, Ken Kennedy Institute at Rice University. #emph[Advancing AI for Climate Risk and Urban Resilience] with Sylvia Dee, Avantika Gori, Arlei Lopes da Silva, Jamie Padgett, and Noemi Vergopolan. (\$80,000)][2025--2026]
 
 
-#entry[Co-PI, NVIDIA. #emph[Computing Infrastructure for AI-enhanced Climate Risk and Resilience at Rice] PI: Arlei Lopes da Silva, with Avantika Gori. in-kind][2025--2025]
-
-
-#entry[PI, Ken Kennedy Institute at Rice University. #emph[Advancing AI for Climate Risk and Urban Resilience] with Sylvia Dee, Avantika Gori, Arlei Lopes da Silva, Jamie Padgett, and Noemi Vergopolan. (\$80,000)][2024--2025]
-
-
-#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Ethan Yang. No.~2413382. (\$20,000)][2024--2025]
-
-
-#entry[Co-PI, Rice University Sustainability Institute. #emph[Workshop on Nature-Based Solutions for Resilient Coastal Cities] PI: Philip Bedient, with Avantika Gori. (\$7,500)][2024--2025]
 
 
 #entry[PI, Texas Water Development Board. #emph[Developing Future Rainfall Frequency Grids for the State of Texas] with John Nielsen-Gammon. (Full grant \$192,828. Subaward \$77,750)][2022--2027]
 
 
+
+
+== Completed
+
+#block(below: 0.8em, sticky: true, emph[Total of amounts listed: \$789,498.])
+
+
+
+
+#entry[Co-PI, NVIDIA. #emph[Computing Infrastructure for AI-enhanced Climate Risk and Resilience at Rice] PI: Arlei Lopes da Silva, with Avantika Gori. (in-kind)][2025]
+
+
+
+
+#entry[PI, Ken Kennedy Institute at Rice University. #emph[Advancing AI for Climate Risk and Urban Resilience] with Sylvia Dee, Avantika Gori, Arlei Lopes da Silva, Jamie Padgett, and Noemi Vergopolan. (\$80,000)][2024--2025]
+
+
+
+
+#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Ethan Yang. No.~2413382. (\$20,000)][2024--2025]
+
+
+
+
+#entry[Co-PI, Rice University Sustainability Institute. #emph[Workshop on Nature-Based Solutions for Resilient Coastal Cities] PI: Philip Bedient, with Avantika Gori. (\$7,500)][2024--2025]
+
+
+
+
 #entry[Co-PI, National Science Foundation -- Climate and Large-Scale Dynamics (CLD). #emph[Collaborative Research: Evaluating the Past and Future of Mississippi River Hydroclimatology to Constrain Risk via Integrated Climate Modeling, Observations, and Reconstructions] PI: Sylvia Dee, with Samuel Muñoz. No.~2147781. (\$472,024)][2022--2025]
+
+
 
 
 #entry[PI, National Science Foundation -- Strengthening America's Infrastructure (SAI). #emph[Collaborative Research: EAGER: Participatory Design for Water Quality Monitoring of Highly Decentralized Water Infrastructure Systems] with Alicia Cooperman, Alex Mayer, Shane Walker, and Manuela Muñoz Fuerte. No.~2120829. (\$85,046)][2022--2025]
 
 
+
+
 #entry[Co-PI, 100,000 Strong in the Americas Innovation Fund. #emph[IFCE-Rice-SENAI Program on Artificial Intelligence for Urban Sustainability and Resilience to Natural Disasters in the Americas] PI: Arlei Lopes da Silva. (\$50,000)][2022--2023]
+
+
 
 
 #entry[Co-PI, Energy Foundation. #emph[Synthesis of Texas Electricity Research from Rice University] PI: Daniel Cohan. (\$24,928)][2022--2023]
 
 
+
+
 #entry[PI, Rice University -- Sustainable Futures Fund (SFF). #emph[Leveraging Earth System Observations at Multiple Scales to Improve Stormwater Management in Houston] with Sylvia Dee. (\$50,000)][2022--2023]
+
+
 
 // Presentations
 = Presentations
@@ -300,8 +346,6 @@
 
 #entry["Statistical Modeling for Nonstationary Hydroclimate Hazards: Challenges and Opportunities". Statistics Colloquium, #strong[Rice University], Houston, TX.][2025]
 
-#entry[Panelist. Exploring Water Resilience to Emerging Challenges, #strong[Society for Risk Analysis], Remote Presentation.][2025]
-
 #entry["Advancing Urban Flood Risk Management through Physics-informed, Data-Driven Hazard Assessment". Earth, Marine, and Environmental Science Seminar, #strong[University of North Carolina], Chapel Hill, NC.][2024]
 
 #entry["Quantifying and Characterizing Uncertain Climate Hazards to Enable Adaptive Resilience". Atmospheric Sciences Seminar, #strong[Texas A&M University], College Station, TX.][2022]
@@ -310,15 +354,11 @@
 
 #entry["Adapting Engineering Design Criteria to a Changing Climate: Insights from House Elevation". Technical Webinar, #strong[ASCE Central New Jersey Branch], Remote Presentation.][2022]
 
-#entry[Panelist. Extreme Weather: How To Report on a World That's Warmer, Colder, Wetter, Drier and Weirder, #strong[31st Annual Conference of the Society of Environmental Journalists], Houston, TX.][2022]
-
 #entry["Predictable and Preventable: Lessons in Climate Risk Management from the Texas Coast (and Beyond)". Climate Risk and Financial Institutions Seminar (Prof. Madison Condon), #strong[Boston University School of Law], Remote Presentation.][2022]
 
 #entry["Extreme Impacts Don't Require Extreme Weather: Lessons from the February 2021 Texas Blackouts". Outreach Event: Science is for Everyone, #strong[American Meteorological Society], Remote Presentation.][2022]
 
 #entry["Extreme Impacts Don't Require Extreme Weather: Lessons from the February 2021 Texas Blackouts". Compound Events Working Group, #strong[Risk KAN (Knowledge Action Networks)], Remote Presentation.][2021]
-
-#entry[Panelist. Tail events: Prediction, Planning, and Performance, #strong[Harvard Electricity Policy Group], Remote Presentation.][2021]
 
 #entry["Towards Adaptive Resilience: Managing Flood Risks in a Changing World". Technical Webinar, #strong[ASCE Central New Jersey Branch], Remote Presentation.][2021]
 
@@ -333,7 +373,28 @@
 #entry["Understanding the Physical Drivers of Extreme Rainfall for Flood Prediction". Oxford Water Network, #strong[Oxford University], Oxford, England.][2016]
 
 
-== First-Author Conference and Workshop Presentations
+== Panels
+
+
+
+
+#entry[Panelist, "Industry-Academia Collaborations on Seasonal and Long-Term TC Hazard Assessment (CERCat)". #strong[Catastrophe Risk Management Conference (CATRISK26)], #emph[Reinsurance Association of America], Orlando, FL.][2026]
+
+
+
+#entry[Panelist, "Exploring Water Resilience to Emerging Challenges". #strong[Society for Risk Analysis], Remote Presentation.][2025]
+
+
+
+#entry[Panelist, "Extreme Weather: How To Report on a World That's Warmer, Colder, Wetter, Drier and Weirder". #strong[31st Annual Conference of the Society of Environmental Journalists], Houston, TX.][2022]
+
+
+
+#entry[Panelist, "Tail events: Prediction, Planning, and Performance". #strong[Harvard Electricity Policy Group], Remote Presentation.][2021]
+
+
+
+== Conference and Workshop Presentations
 
 
 
@@ -344,10 +405,6 @@
 
 
 
-
-
-
-#entry["Industry-Academia Collaborations on Seasonal and Long-Term TC Hazard Assessment (CERCat)". #strong[Catastrophe Risk Management Conference (CATRISK26)], #emph[Reinsurance Association of America], Orlando, FL \[#emph[Panel]\].][2026]
 
 
 
@@ -667,11 +724,11 @@
 
 #entry[#strong[Streamflow Forecasting over the US]: Rice Data to Knowledge (D2K) Lab.][Spring 2026]
 
+#entry[#strong[Predicting Streamflow for Hill Country Gauges Using a Transformer-based Model]: Rice Data to Knowledge (D2K) Lab.][Fall 2025]
+
 #entry[#strong[Optimal Policy for Decentralized Wastewater Systems (DWS) while Relaxing Certainty]: Rice Computational Mathematics and Operations Research (CMOR) Senior Project.][2024-2025]
 
 #entry[#strong[Flood Sight | Advancing Real-Time Flood Predictions for Situational Awareness]: Rice Data to Knowledge (D2K) Lab.][Spring 2025]
-
-#entry[#strong[Predicting Streamflow for Hill Country Gauges Using a Transformer-based Model]: Rice Data to Knowledge (D2K) Lab.][Fall 2025]
 
 // Service
 = Service Activities
@@ -712,44 +769,48 @@
 
 == Sessions Convened
 
-#entry[#strong[Co-Convener]. #emph[NH43C - Advances in Urban Flood Risk Assessment and Adaptation IV Poster]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH43D - Advances in Urban Flood Risk Assessment and Adaptation V Poster]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
+#entry[#strong[Co-Convener]. #emph[Interdisciplinary Advances in Catastrophe Modeling and Disaster Resilience: Bridging Science, Policy, and Practice] (2 sessions: NH41E, NH43B). #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH41E - Interdisciplinary Advances in Catastrophe Modeling and Disaster Resilience: Bridging Science, Policy, and Practice I Poster]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH43B - Interdisciplinary Advances in Catastrophe Modeling and Disaster Resilience: Bridging Science, Policy, and Practice II Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH31A - Advances in Urban Flood Risk Assessment and Adaptation I Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
+#entry[#strong[Co-Convener]. #emph[Advances in Urban Flood Risk Assessment and Adaptation] (5 sessions: NH31A, NH32A, NH33A, NH43C, NH43D). #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH32A - Advances in Urban Flood Risk Assessment and Adaptation II Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
-#entry[#strong[Co-Convener]. #emph[NH33A - Advances in Urban Flood Risk Assessment and Adaptation III Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
 #entry[#strong[Organizing Committee Member]. #emph[2025 Texas Climate Conference]. #strong[Rice University], Houston, TX.][2025]
 
+
+
 #entry[#strong[Co-Organizer]. #emph[Nature-Based Solutions for a Resilient Gulf Coast]. #strong[Rice University], Houston, TX.][2025]
 
-#entry[#strong[Primary Convener]. #emph[H31G - Integrating Social, Scientific, and Engineering Approaches to Identify and Address Gaps in Water Infrastructure and Household Water Security I Oral]. #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2023]
 
-#entry[#strong[Primary Convener]. #emph[H33P - Integrating Social, Scientific, and Engineering Approaches to Identify and Address Gaps in Water Infrastructure and Household Water Security II Poster]. #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2023]
+
+#entry[#strong[Primary Convener]. #emph[Integrating Social, Scientific, and Engineering Approaches to Identify and Address Gaps in Water Infrastructure and Household Water Security] (2 sessions: H31G, H33P). #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2023]
+
+
 
 #entry[#strong[Convener]. #emph[NH41C - Hybrid Modeling and Digital Twin Systems for Flood Hazard Prediction and Risk Assessment at Different Spatial Scales]. #strong[American Geophysical Union Fall Meeting], Washington, DC.][2023]
 
-#entry[#strong[Chair]. #emph[H44G - Water and Society: Interdisciplinary Perspectives on Hydroclimatic Forecasting for Water Resources Decision Making I Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2021]
 
-#entry[#strong[Chair]. #emph[H45V - Water and Society: Interdisciplinary Perspectives on Hydroclimatic Forecasting for Water Resources Decision Making III Poster]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2021]
 
-#entry[#strong[Chair]. #emph[H45V - Water and Society: Interdisciplinary Perspectives on Hydroclimatic Forecasting for Water Resources Decision Making Poster Summary Session]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2021]
+#entry[#strong[Chair]. #emph[Water and Society: Interdisciplinary Perspectives on Hydroclimatic Forecasting for Water Resources Decision Making] (3 sessions: H44G, H45V). #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2021]
+
+
 
 #entry[#strong[Primary Convener]. #emph[NH53 -- Emerging Needs and Approaches for Climate Services: Understanding and Developing Innovative Approaches to User-Oriented Climate Services]. #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2019]
 
+
+
 #entry[#strong[Student Organizer]. #emph[Earth and Environmental Engineering Student Research Symposium]. #strong[Columbia University], New York, NY.][2018]
+
+
 
 #entry[#strong[Student Organizer]. #emph[Earth and Environmental Engineering Student Research Symposium]. #strong[Columbia University], New York, NY.][2017]
 
 
-== Media Highlights
+// Media Coverage
+= Outreach and Media
 
 
 #entry["Inteligencia artificial y el pronóstico del tiempo". #strong[Telemundo Houston] \[#emph[podcast]\].][2026]
