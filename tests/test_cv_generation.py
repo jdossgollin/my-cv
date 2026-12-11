@@ -90,6 +90,9 @@ def test_template_rendering():
         filters.extract_year,
         filters.trim_university,
         filters.format_collaborators,
+        filters.sort_by_term,
+        filters.group_sessions,
+        filters.sum_awards,
     ]
 
     cv = CV(CONFIG_FILE, filters=my_filters)
