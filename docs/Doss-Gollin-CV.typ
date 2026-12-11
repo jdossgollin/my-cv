@@ -189,7 +189,7 @@
 
 #entry[\[21\] Liu, Y., #strong[Doss-Gollin, J.], Dai, Q., Veeraraghavan, A., and Balakrishnan, G.: "Downscaling Extreme Precipitation with Wasserstein Regularized Diffusion". #emph[IEEE Transactions on Geoscience and Remote Sensing]. DOI: #mono(link("https://doi.org/10.1109/TGRS.2025.3611872")[10.1109\/TGRS.2025.3611872])][2025]
 
-#entry[\[20\] #advisee[Lu, Y.], Seiyon Lee, B., and #strong[Doss-Gollin, J.]: "Bayesian Spatiotemporal Nonstationary Model Quantifies Robust Increases in Daily Extreme Rainfall across the Western Gulf Coast". #emph[Environmental Research: Climate]. DOI: #mono(link("https://doi.org/10.1088/2752-5295/adf56e")[10.1088\/2752-5295\/adf56e])][2025]
+#entry[\[20\] #advisee[Lu, Y.], Lee, B. S., and #strong[Doss-Gollin, J.]: "Bayesian Spatiotemporal Nonstationary Model Quantifies Robust Increases in Daily Extreme Rainfall across the Western Gulf Coast". #emph[Environmental Research: Climate]. DOI: #mono(link("https://doi.org/10.1088/2752-5295/adf56e")[10.1088\/2752-5295\/adf56e])][2025]
 
 #entry[\[19\] O'Donnell, M., Murphy, K., #strong[Doss-Gollin, J.], Dee, S., and Munoz, S.: "Evaluation of Hydroclimatic Biases in the Community Earth System Model (CESM1) within the Mississippi River Basin". #emph[Hydrology and Earth System Sciences]. DOI: #mono(link("https://doi.org/10.5194/hess-29-4637-2025")[10.5194\/hess-29-4637-2025])][2025]
 
@@ -269,13 +269,13 @@
 #entry[PI, Ken Kennedy Institute at Rice University. #emph[Advancing AI for Climate Risk and Urban Resilience] with Sylvia Dee, Avantika Gori, Arlei Lopes da Silva, Jamie Padgett, and Noemi Vergopolan. (\$80,000)][2024--2025]
 
 
-#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Yi-Chen Yang. No.~2413382. (\$20,000)][2024--2025]
+#entry[Co-PI, National Science Foundation -- Industry-University Cooperative Research Centers (IUCRC). #emph[IUCRC Planning Grant Rice University: Center for Climate, Equity and Resilience in Catmodeling (CERCat)] PI: Jamie Padgett, with Katherine Ensor, Avantika Gori, Leonardo Dueñas Osorio, Brian Davison, David Casagrande, Maryam Rahnemoonfar, Paolo Bocchini, and Ethan Yang. No.~2413382. (\$20,000)][2024--2025]
 
 
 #entry[Co-PI, Rice University Sustainability Institute. #emph[Workshop on Nature-Based Solutions for Resilient Coastal Cities] PI: Philip Bedient, with Avantika Gori. (\$7,500)][2024--2025]
 
 
-#entry[PI, Texas Water Development Board. #emph[Developing Future Rainfall Frequency Grids for the State of Texas] with John Nielsen-Gammon. (Full grant \$192,828. Subaward \$77,750)][2022--2026]
+#entry[PI, Texas Water Development Board. #emph[Developing Future Rainfall Frequency Grids for the State of Texas] with John Nielsen-Gammon. (Full grant \$192,828. Subaward \$77,750)][2022--2027]
 
 
 #entry[Co-PI, National Science Foundation -- Climate and Large-Scale Dynamics (CLD). #emph[Collaborative Research: Evaluating the Past and Future of Mississippi River Hydroclimatology to Constrain Risk via Integrated Climate Modeling, Observations, and Reconstructions] PI: Sylvia Dee, with Samuel Muñoz. No.~2147781. (\$472,024)][2022--2025]
@@ -334,6 +334,12 @@
 
 
 == First-Author Conference and Workshop Presentations
+
+
+
+
+
+#entry["STAMPEDE: A Duration-Dependent Hierarchical Bayesian Framework for Nonstationary IDF Curves with Improved Out-of-Sample Sub-Hourly Estimates". #strong[2026 ENVR Workshop], #emph[American Statistical Association Section on Statistics and the Environment], Houston, TX \[#emph[Poster]\].][2026]
 
 
 
@@ -461,6 +467,12 @@
 
 
 
+#entry[#advisee[Dongwook Kim]: "Comparing the Fidelity of Optimal Storm Sampling Approaches for Flood Hazard Assessment". #strong[American Geophysical Union Fall Meeting 2026], San Francisco, CA \[#emph[Poster]\].][2026]
+
+
+
+
+
 #entry[#advisee[Dongwook Kim]: "Evaluating the Generalization of Sentinel-1 Flood Mapping across Diverse Environments". #strong[Fall Meeting], #emph[Consortium for Enhancing Resilience and Catastrophe Modeling (CERCat)], Bethlehem, PA \[#emph[Poster]\].][2026]
 
 
@@ -583,6 +595,8 @@
 
 #entry[True Furrh: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Committee Member].][2021---]
 
+#entry[Fuad Hasan: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Committee Member].][]
+
 #entry[Dongwook Kim: #strong[Ph.D.] in Civil and Environmental Engineering, Rice University. #strong[Primary Advisor].][2024---]
 
 #entry[Sidhika Tripathee: #strong[M.S.] in Earth, Environmental, and Planetary Sciences, Rice University. #strong[Committee Member].][]
@@ -641,6 +655,8 @@
 #block(below: 1em, emph[Year indicates graduation year.])
 
 
+#entry[Dafa Briliant Herdiansyah: #emph[B.S. in Civil and Environmental Engineering], Nanyang Technological University.][2027]
+
 #entry[Zain Rahman: #emph[B.S. in Computer Science], Rice University.][2027]
 
 #entry[Kyle Olcott: #emph[B.S. in Civil and Environmental Engineering], Rice University.][2025]
@@ -652,6 +668,8 @@
 
 == Teams Advised
 
+
+#entry[#strong[Streamflow Forecasting over the US]: Rice Data to Knowledge (D2K) Lab.][Spring 2026]
 
 #entry[#strong[Optimal Policy for Decentralized Wastewater Systems (DWS) while Relaxing Certainty]: Rice Computational Mathematics and Operations Research (CMOR) Senior Project.][2024-2025]
 
@@ -684,7 +702,7 @@
 
 == Professional Service
 
-#entry[#strong[Working Group Member], Digital Twins - Beyond Physical Systems. Digital Earths Lighthouse Activity.][2026--2030]
+#entry[#strong[Working Group Member], Digital Twins: Beyond Physical Systems. World Climate Research Programme (WCRP) Digital Earths Lighthouse Activity.][2026--2030]
 
 #entry[#strong[Committee Member], Water and Society Newsletter Committee. American Geophysical Union.][2024---]
 
@@ -692,8 +710,8 @@
 
 
 == Peer Review
-#entry[#strong[Journals:] AGU Advances; Climate Risk Management; Climatic Change; Communications Earth and Environment; Earth's Future; Energy Technology; Engineering Applications of Computational Fluid Mechanics; Environmental Data Science; Environmental Research Letters; Environmental Research: Climate; Geophysical Research Letters; Hydrology and Earth System Sciences; IEEE Transactions on Geoscience and Remote Sensing; Joule; Journal of Applied Meteorology and Climatology; Journal of Catastrophe Risk and Resilience; Journal of Hydrology; Journal of Water Resources Planning and Management; Machine Learning: Earth; Natural Hazards and Earth System Sciences; npj Natural Hazards; Oxford Development Studies; Water Resources Research; Water Security; Weather, Climate, and Society.][]
-#entry[#strong[Funding Agencies:] Department of Energy (BER); Dutch Research Council (NWO); National Science Foundation.][]
+#entry[#strong[Journals:] AGU Advances; Climate Risk Management; Climatic Change; Communications Earth and Environment; Earth's Future; Energy Technology; Engineering Applications of Computational Fluid Mechanics; Environmental Data Science; Environmental Research Letters; Environmental Research: Climate; Environmental Research: Water; Geophysical Research Letters; Hydrological Sciences Journal; Hydrology and Earth System Sciences; IEEE Transactions on Geoscience and Remote Sensing; Joule; Journal of Applied Meteorology and Climatology; Journal of Catastrophe Risk and Resilience; Journal of Hydrology; Journal of Water Resources Planning and Management; Machine Learning: Earth; Natural Hazards and Earth System Sciences; npj Natural Hazards; Oxford Development Studies; Science; Scientific Reports; Water Resources Research; Water Security; Weather, Climate, and Society.][]
+#entry[#strong[Funding Agencies:] Department of Energy (BER); Dutch Research Council (NWO); King Abdullah University of Science and Technology (KAUST); National Science Foundation.][]
 #entry[#strong[Other:] Electric Power Research Institute (EPRI); Texas Water Development Board (TWDB).][]
 
 == Sessions Convened
@@ -711,6 +729,8 @@
 #entry[#strong[Co-Convener]. #emph[NH32A - Advances in Urban Flood Risk Assessment and Adaptation II Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
 
 #entry[#strong[Co-Convener]. #emph[NH33A - Advances in Urban Flood Risk Assessment and Adaptation III Oral]. #strong[American Geophysical Union Fall Meeting], New Orleans, LA.][2025]
+
+#entry[#strong[Organizing Committee Member]. #emph[2025 Texas Climate Conference]. #strong[Rice University], Houston, TX.][2025]
 
 #entry[#strong[Co-Organizer]. #emph[Nature-Based Solutions for a Resilient Gulf Coast]. #strong[Rice University], Houston, TX.][2025]
 
@@ -735,6 +755,8 @@
 
 == Media Highlights
 
+
+#entry["Inteligencia artificial y el pronóstico del tiempo". #strong[Telemundo Houston] \[#emph[podcast]\].][2026]
 
 #entry["Houston después de Harvey: ¿Estamos preparados para otro huracán? | Bajo la Amenaza del Golfo \#1". #strong[Telemundo Houston] \[#emph[recorded video interview]\].][2026]
 

@@ -14,7 +14,7 @@ Try each path in order; first existing wins. If none exist, collect the miss and
 | Name | Candidate paths | Source file | Feeds CV file | Direction |
 |---|---|---|---|---|
 | proposals | `~/Documents/proposals` | `registry.yml` (already aggregated by `scripts/sync_proposals.py`) | `my-cv-data/grants.yml` | one-way, **funded only** (`status` ∈ {`active`, `complete`}) |
-| peer-review | `~/Documents/peer-review` | year folders (one dir per review) | `my-cv-data/review.yml` | one-way |
+| peer-review | `$GITHUB_REPOS/jdossgollin/peer-review`, `~/Documents/peer-review` | year folders (one dir per review) | `my-cv-data/review.yml` | one-way |
 | career-dossier | `~/Documents/personal/career-dossier` | TBD | TBD | **pending — do not sync** |
 
 Path fallbacks are a list so the same skill works across machines. If a path misses, ask the user once for the correct location (or permission to search), then add it to the list in this file.
