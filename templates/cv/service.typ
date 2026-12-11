@@ -22,12 +22,10 @@
 #entry[#strong[Other:] ((* for i in data.review_activities | selectattr("type", "equalto", "external") | sort(attribute="name") *))(((i.name | escape_typst)))((* if not loop.last *)); ((* endif *))((* endfor *)).][]
 
 == Sessions Convened
-((* for i in data.sessions_organized | sort(attribute="date", reverse=True) *))
+((* for i in data.sessions_organized | group_sessions *))
+((* if i.n > 1 *))
+#entry[#strong[(((i.role)))]. #emph[(((i.series | escape_typst)))] ((( "(" ~ i.n ~ " sessions: " ~ (i.codes | join(", ")) ~ ")" ))). #strong[(((i.event | escape_typst)))], (((i.location))).][(((i.date | extract_year)))]
+((* else *))
 #entry[#strong[(((i.role)))]. #emph[(((i.session | escape_typst)))]. #strong[(((i.event | escape_typst)))], (((i.location))).][(((i.date | extract_year)))]
-((* endfor *))
-
-== Media Highlights
-
-((* for i in data.media_coverage | sort(attribute="date", reverse=True) *))
-#entry["(((i.title | escape_typst)))". #strong[(((i.publication | escape_typst)))]((* if i.author *)) --- (((i.author | escape_typst)))((* endif *))((* if i.format *)) \[#emph[((( i.format | lower )))]\]((* endif *)).][(((i.date | extract_year)))]
+((* endif *))
 ((* endfor *))

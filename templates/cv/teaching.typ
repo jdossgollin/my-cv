@@ -40,6 +40,6 @@
 
 == Teams Advised
 
-((* for team in data.teams_advised | sort(attribute="year", reverse=True) *))
+((* for team in data.teams_advised | sort_by_term *))
 #entry[#strong[(((team.project_title)))]: (((team.program))).][(((team.period)))]
 ((* endfor *))

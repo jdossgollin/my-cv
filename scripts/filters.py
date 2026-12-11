@@ -85,6 +85,58 @@ def format_collaborators(collaborators: list[dict], my_role: str) -> str:
     return ", ".join(parts)
 
 
+TERM_RANK = {"Spring": 1, "Summer": 2, "Fall": 3}
+
+
+def sort_by_term(entries: list[dict], reverse: bool = True) -> list[dict]:
+    """Sort by `year`, then by the term named in `period` (Spring < Summer < Fall).
+
+    A `period` that names no term (e.g. "2024-2025") ranks with Spring, since an
+    academic year ends in spring.
+    """
+
+    def key(e: dict) -> tuple[int, int]:
+        term = next((t for t in TERM_RANK if t in str(e.get("period", ""))), "Spring")
+        return (int(e["year"]), TERM_RANK[term])
+
+    return sorted(entries, key=key, reverse=reverse)
+
+
+# "NH31A - Advances in Urban Flood Risk ... I Oral" -> code, series title, part
+SESSION_RE = re.compile(
+    r"^(?P<code>[A-Z]+\d+[A-Z]?)\s*[-–]+\s*(?P<title>.*?)"
+    r"(?:\s+(?:[IVX]+))?(?:\s+(?:Oral|Poster Summary Session|Poster))?$"
+)
+
+
+def group_sessions(entries: list[dict]) -> list[dict]:
+    """Merge the parts of one session series at one meeting into a single entry.
+
+    Entries sharing role, event, year, location and series title become one dict
+    with `series`, `codes` (unique, in order) and `n` (number of sessions).
+    Entries whose session name has no AGU-style code pass through with n = 1.
+    """
+    groups: dict[tuple, dict] = {}
+    for e in sorted(entries, key=lambda e: e["date"]):
+        m = SESSION_RE.match(e["session"])
+        series = m.group("title") if m else e["session"]
+        k = (e["role"], e["event"], e["date"][:4], e["location"], series)
+        g = groups.setdefault(k, {**e, "series": series, "codes": [], "n": 0})
+        g["n"] += 1
+        if m and m.group("code") not in g["codes"]:
+            g["codes"].append(m.group("code"))
+    return sorted(groups.values(), key=lambda g: g["date"], reverse=True)
+
+
+def sum_awards(grants: list[dict]) -> int:
+    """Total of `total_award` over grants that are not in-kind."""
+    return sum(
+        int(g["total_award"])
+        for g in grants
+        if g.get("total_award") and str(g.get("in_kind", "")).lower() != "true"
+    )
+
+
 def _join_names(names: list[str]) -> str:
     """Join names with Oxford comma: 'A', 'A and B', 'A, B, and C'."""
     if len(names) == 0:

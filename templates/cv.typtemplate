@@ -92,5 +92,6 @@
 ((* include 'cv/presentations.typ' *))
 ((* include 'cv/teaching.typ' *))
 ((* include 'cv/service.typ' *))
+((* include 'cv/media.typ' *))
 ((* include 'cv/languages.typ' *))
 ((* include 'cv/experience.typ' *))
