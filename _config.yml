@@ -28,6 +28,8 @@ publications:
   - title: Papers
     file: my-papers.bib
 
+# Maps each section title to its YAML file. The order here does not set the
+# order in the CV; that is set by the includes in templates/cv.typtemplate.
 sections:
   - title: Appointments
     file: appointments.yml

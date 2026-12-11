@@ -1,6 +1,6 @@
 ---
 name: sync-cv-data
-description: Use when the user wants to refresh my-cv-data/ from sibling repos (proposals, peer-review). Reads each source's own aggregated form, diffs against current CV data, surfaces discrepancies as questions, and only writes with user approval.
+description: Use when the user wants to refresh my-cv-data/ from sibling repos (the notes vault for grants and advising, peer-review). Reads each source's own aggregated form, diffs against current CV data, surfaces discrepancies as questions, and only writes with user approval.
 ---
 
 # Sync CV data
@@ -13,7 +13,7 @@ Try each path in order; first existing wins. If none exist, collect the miss and
 
 | Name | Candidate paths | Source file | Feeds CV file | Direction |
 |---|---|---|---|---|
-| proposals | `~/Documents/proposals` | `registry.yml` (already aggregated by `scripts/sync_proposals.py`) | `my-cv-data/grants.yml` | one-way, **funded only** (`status` ∈ {`active`, `complete`}) |
+| notes-vault | `$GITHUB_REPOS/jdossgollin/notes` (generators in `$GITHUB_REPOS/jdossgollin/notes-system`) | funded proposal pages (`projects/`) and person pages with an `advisee:` block (`db/people/`) | `my-cv-data/grants.yml`, `my-cv-data/advising.yml` | one-way; the CV files are generated, so fix data in the vault, never in the YAML |
 | peer-review | `$GITHUB_REPOS/jdossgollin/peer-review`, `~/Documents/peer-review` | year folders (one dir per review) | `my-cv-data/review.yml` | one-way |
 | career-dossier | `~/Documents/personal/career-dossier` | TBD | TBD | **pending — do not sync** |
 
@@ -24,7 +24,7 @@ Path fallbacks are a list so the same skill works across machines. If a path mis
 1. **Probe.** For each source, check candidate paths. Collect misses.
 2. **Batch-ask misses.** If anything is missing, ask the user in one message: "Couldn't find X, Y. Where are they, or should I search?" Update the paths list in this file with their answer.
 3. **Per active source, diff.**
-   - `proposals`: load `proposals/registry.yml` and `my-cv-data/grants.yml`. Match on `id`. Report: new in source, missing from source, fields changed.
+   - `notes-vault`: from `notes-system`, run `uv run python -m notes_system.personal.generate_grants_yml --out <scratch>/grants.yml` and `uv run python -m notes_system.personal.person_views --out <scratch>/advising.yml`, then diff each against the file in `my-cv-data/`. Report every changed entry, including ones nobody asked for (a renamed person page changes a collaborator's name). Once approved, rerun without `--out` to write into `my-cv-data/`. A grant's `status` comes from its `end` year, so a grant that closed this year reads `active` until January (jdossgollin/notes-system#20).
    - `peer-review`: enumerate unique venues across year folders. Compare to names in `review.yml`. Report: venues reviewed-for but not listed.
 4. **Present findings, ask before writing.** Group by source. For each change, state what would change and why. Get explicit approval before editing `my-cv-data/`.
 5. **Handle conflicts as questions.** If both sides changed the same field differently, do not auto-resolve — ask.
