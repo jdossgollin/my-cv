@@ -120,7 +120,7 @@
 
 #institution[Yale University]
 
-#entry(indent: 2em, hang: 0pt)[#emph[B.S. in Mechanical Engineering]][2015]
+#entry(indent: 2em, hang: 0pt)[#emph[B.S. in Mechanical Engineering, cum laude]][2015]
 
 
 // Awards
@@ -480,7 +480,7 @@
 
 
 
-#entry["Adaptive Resilience through Real Options and Deep Reinforecement Learning". #strong[Doctoral Consortium on Computational Sustainability], #emph[Carnegie Mellon University], Pittsburgh,  PA \[#emph[Talk]\].][2019]
+#entry["Adaptive Resilience through Real Options and Deep Reinforcement Learning". #strong[Doctoral Consortium on Computational Sustainability], #emph[Carnegie Mellon University], Pittsburgh,  PA \[#emph[Talk]\].][2019]
 
 
 
@@ -786,11 +786,11 @@
 
 
 
+#entry[#strong[Chair]. #emph[NH41C - Hybrid Modeling and Digital Twin Systems for Flood Hazard Prediction and Risk Assessment at Different Spatial Scales]. #strong[American Geophysical Union Fall Meeting], Washington, DC.][2024]
+
+
+
 #entry[#strong[Primary Convener]. #emph[Integrating Social, Scientific, and Engineering Approaches to Identify and Address Gaps in Water Infrastructure and Household Water Security] (2 sessions: H31G, H33P). #strong[American Geophysical Union Fall Meeting], San Francisco, CA.][2023]
-
-
-
-#entry[#strong[Convener]. #emph[NH41C - Hybrid Modeling and Digital Twin Systems for Flood Hazard Prediction and Risk Assessment at Different Spatial Scales]. #strong[American Geophysical Union Fall Meeting], Washington, DC.][2023]
 
 
 
